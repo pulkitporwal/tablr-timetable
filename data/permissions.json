@@ -1,0 +1,378 @@
+[
+    {
+        "code": "classrooms.update",
+        "name": "Edit Classroom",
+        "category": "Classrooms",
+        "description": "Allows updating classroom details.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "exam_timetable.create",
+        "name": "Create Exam Timetable",
+        "category": "Exam Timetable",
+        "description": "Allows creating exam timetables.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "weekly_timetable.manage",
+        "name": "Manage Weekly Timetables",
+        "category": "Weekly Timetable",
+        "description": "Full control over weekly timetables.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "resources.update",
+        "name": "Update Resource",
+        "category": "Resources",
+        "description": "Allows editing uploaded resources.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "classrooms.delete",
+        "name": "Delete Classroom",
+        "category": "Classrooms",
+        "description": "Allows deleting classrooms.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "classrooms.create",
+        "name": "Create Classroom",
+        "category": "Classrooms",
+        "description": "Allows creating classroom records.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "timeslots.delete",
+        "name": "Delete Timeslot",
+        "category": "Timeslots",
+        "description": "Allows removing time slots.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "exam_timetable.delete",
+        "name": "Delete Exam Timetable",
+        "category": "Exam Timetable",
+        "description": "Allows deleting exam timetables.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "courses.update",
+        "name": "Update Course",
+        "category": "Courses",
+        "description": "Allows editing course details.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "faculty.update",
+        "name": "Edit Faculty Details",
+        "category": "Faculty",
+        "description": "Allows updating faculty information.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "classrooms.read",
+        "name": "View Classrooms",
+        "category": "Classrooms",
+        "description": "Allows viewing classroom information.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "weekly_timetable.update",
+        "name": "Edit Weekly Timetable",
+        "category": "Weekly Timetable",
+        "description": "Allows editing weekly timetables.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "faculty.manage",
+        "name": "Manage Faculty",
+        "category": "Faculty",
+        "description": "Full control over faculty actions.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "exam_timetable.manage",
+        "name": "Manage Exam Timetables",
+        "category": "Exam Timetable",
+        "description": "Full control over exam timetable operations.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "timeslots.manage",
+        "name": "Manage Timeslots",
+        "category": "Timeslots",
+        "description": "Full control over scheduling and time slot management.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "timeslots.create",
+        "name": "Create Timeslot",
+        "category": "Timeslots",
+        "description": "Allows creating time slots for scheduling.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "weekly_timetable.delete",
+        "name": "Delete Weekly Timetable",
+        "category": "Weekly Timetable",
+        "description": "Allows deleting a timetable.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "resources.read",
+        "name": "View Resources",
+        "category": "Resources",
+        "description": "Allows viewing academic resources.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "weekly_timetable.read",
+        "name": "View Weekly Timetable",
+        "category": "Weekly Timetable",
+        "description": "Allows viewing weekly timetables.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "timeslots.read",
+        "name": "View Timeslots",
+        "category": "Timeslots",
+        "description": "Allows viewing all available timeslots.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "timeslots.update",
+        "name": "Update Timeslot",
+        "category": "Timeslots",
+        "description": "Allows updating timeslot details.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "exam_timetable.update",
+        "name": "Edit Exam Timetable",
+        "category": "Exam Timetable",
+        "description": "Allows updating exam schedules.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "courses.delete",
+        "name": "Delete Course",
+        "category": "Courses",
+        "description": "Allows deleting a course.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "courses.read",
+        "name": "View Courses",
+        "category": "Courses",
+        "description": "Allows reading and listing courses.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "weekly_timetable.create",
+        "name": "Create Weekly Timetable",
+        "category": "Weekly Timetable",
+        "description": "Allows generating timetables for classes.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "courses.create",
+        "name": "Create Course",
+        "category": "Courses",
+        "description": "Allows creation of new courses.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "timeslots.update",
+        "name": "Edit Timeslot",
+        "category": "Timeslots",
+        "description": "Allows updating time slot details.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "resources.manage",
+        "name": "Manage Resources",
+        "category": "Resources",
+        "description": "Full control over academic resources.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "exam_timetable.read",
+        "name": "View Exam Timetable",
+        "category": "Exam Timetable",
+        "description": "Allows viewing exam timetables.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "faculty.read",
+        "name": "View Faculty List",
+        "category": "Faculty",
+        "description": "Allows viewing faculty information.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "faculty.create",
+        "name": "Add Faculty Member",
+        "category": "Faculty",
+        "description": "Allows creation of faculty records.",
+        "subscriptionPlan": [
+            "free",
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "classrooms.manage",
+        "name": "Manage Classrooms",
+        "category": "Classrooms",
+        "description": "Full access to classroom operations.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    },
+    {
+        "code": "resources.create",
+        "name": "Upload Resource",
+        "category": "Resources",
+        "description": "Allows uploading and creating learning resources.",
+        "subscriptionPlan": [
+            "basic",
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "faculty.delete",
+        "name": "Remove Faculty Member",
+        "category": "Faculty",
+        "description": "Allows deleting faculty profiles.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "resources.delete",
+        "name": "Delete Resource",
+        "category": "Resources",
+        "description": "Allows deleting academic or media resources.",
+        "subscriptionPlan": [
+            "premium",
+            "enterprise"
+        ]
+    },
+    {
+        "code": "courses.manage",
+        "name": "Manage Courses",
+        "category": "Courses",
+        "description": "Full control over course management.",
+        "subscriptionPlan": [
+            "enterprise"
+        ]
+    }
+]
